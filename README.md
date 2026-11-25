@@ -90,20 +90,20 @@ Model Context Protocol servers that expose the API to agents.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Aetherai Authentication](https://apis.io/security/aetherai/aetherai-authentication/)
-- [Aetherai Domain Security](https://apis.io/security/aetherai/aetherai-domain-security/)
+- [aetherAI Authentication](https://apis.io/security/aetherai/aetherai-authentication/)
+- [aetherAI Domain Security](https://apis.io/security/aetherai/aetherai-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Aetherai Plans Pricing](https://apis.io/plans/aetherai/aetherai-plans-pricing/)
+- [aetherAI Plans Pricing](https://apis.io/plans/aetherai/aetherai-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Aetherai Rate Limits](https://apis.io/rate-limits/aetherai/aetherai-rate-limits/)
+- [aetherAI Rate Limits](https://apis.io/rate-limits/aetherai/aetherai-rate-limits/)
 
 ## Where to find this API
 
@@ -117,18 +117,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 19.9** — emerging · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 20.5** — emerging · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
 | Contract quality | 0.0 |
 | Contract governance | 18.2 |
-| Operational transparency | 2.6 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 19.0 |
-| Access clarity | 25.0 |
+| Access clarity | 29.8 |
 
-**Agent readiness 7.2** — agent-aware
+**Agent readiness 7.0** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -153,8 +153,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 19.1** — Health
+**Regulatory alignment 14.7** — Health
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/aetherai/](https://apis.io/providers/aetherai/).
 
